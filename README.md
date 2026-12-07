@@ -24,5 +24,11 @@ See [docs/importing.md](docs/importing.md) for the iOS Shortcut that imports scr
 
 | App | Weeks | Latest |
 | --- | --- | --- |
-| [Link-a-Pix](Link-a-Pix/) | 11 | [2026-10-30](Link-a-Pix/2026-10-30/) |
+| [B&W Pic-a-Pix](B&W Pic-a-Pix/) | 3 | [2026-11-13](B&W Pic-a-Pix/2026-11-13/) |
+| [Block-a-Pix](Block-a-Pix/) | 2 | [2026-11-06](Block-a-Pix/2026-11-06/) |
+| [Cross-a-Pix](Cross-a-Pix/) | 2 | [2026-11-06](Cross-a-Pix/2026-11-06/) |
+| [Fill-a-Pix](Fill-a-Pix/) | 2 | [2026-11-06](Fill-a-Pix/2026-11-06/) |
+| [Link-a-Pix](Link-a-Pix/) | 12 | [2026-11-06](Link-a-Pix/2026-11-06/) |
+| [Pic-a-Pix](Pic-a-Pix/) | 2 | [2026-11-06](Pic-a-Pix/2026-11-06/) |
+| [Sym-a-Pix](Sym-a-Pix/) | 2 | [2026-11-06](Sym-a-Pix/2026-11-06/) |
 <!-- archive:end -->

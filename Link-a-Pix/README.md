@@ -2,12 +2,13 @@
 
 # Link-a-Pix
 
-11 weeks archived. [Back to the archive](../)
+12 weeks archived. [Back to the archive](../)
 
 ## 2026
 
 <table>
 <tr>
+<td align="center"><a href="2026-11-06/"><img src="2026-11-06/complete.png" width="160" alt="Link-a-Pix 2026-11-06"><br>2026-11-06</a></td>
 <td align="center"><a href="2026-10-30/"><img src="2026-10-30/complete.png" width="160" alt="Link-a-Pix 2026-10-30"><br>2026-10-30</a></td>
 </tr>
 </table>
